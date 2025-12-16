@@ -1,0 +1,20 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_capabilities
+
+actions:
+  - action_show_capabilities
+
+responses:
+  utter_greet:
+  - text: "Hello! I'm a Rasa conversational AI framework."
+  
+  utter_goodbye:
+  - text: "Goodbye! Feel free to return anytime."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

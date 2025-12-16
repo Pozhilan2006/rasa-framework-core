@@ -1,0 +1,17 @@
+version: "3.1"
+
+stories:
+
+- story: User asks about capabilities
+  steps:
+  - intent: ask_capabilities
+  - action: action_show_capabilities
+
+- story: Complete conversation flow
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_capabilities
+  - action: action_show_capabilities
+  - intent: goodbye
+  - action: utter_goodbye

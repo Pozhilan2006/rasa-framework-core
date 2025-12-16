@@ -1,0 +1,41 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - hey there
+    - hi there
+    - greetings
+    - what's up
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - see you
+    - talk to you later
+    - catch you later
+    - have a good day
+    - take care
+    - bye bye
+    - until next time
+
+- intent: ask_capabilities
+  examples: |
+    - what can you do
+    - what are your capabilities
+    - tell me what you can do
+    - what features do you have
+    - what can you help me with
+    - show me your capabilities
+    - what are you capable of
+    - what functions do you have
+    - what is your purpose
+    - help me understand what you do
